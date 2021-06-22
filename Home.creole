@@ -1,7 +1,7 @@
 Welcome to the yellow-vein-mosaic-disease-prediction-in-okra-leaves wiki!
 # Objective 
 
-The goal of this project is to help farmers to identify 'Yellow Vein Mosaic Disease' at an early stage and suggest pesticides to control and stop the further spread of disease and this particular disease is a major disease in okra plants and it also spread through whiteflies from one plant to another plant and affects the growth of the every okra plant. so I and my friend Teja collected data of 2000(healthy & diseased leaves of okra) from our nearest field to create a model.
+The goal of this project is to help farmers to identify 'Yellow Vein Mosaic Disease' at an early stage and suggest pesticides to control and stop the further spread of disease and this particular disease is a major disease in okra plants and it also spread through whiteflies from one plant to another plant and affects the growth of the every okra plant. so I and my friend Teja collected data of 2000(healthy & diseased leaves of okra) from our nearest field.
 
 # Yellow Vein Mosaic Diseased Leaf
 
